@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse all lost and found item reports at Salim Habib University.">
+  <title>Browse items - CampusFind</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/browse.css">
+</head>
+<body data-page="browse">
+  <div id="navbar"></div>
+  <main>
+    <header class="page-header"><div class="container"><h1>Browse all items</h1><p>Every lost and found report, newest first. Contact details are never shown.</p></div></header>
+    <section class="section">
+      <div class="container">
+        <div class="stats" aria-label="Dashboard">
+          <div class="stat lost"><strong id="statLost">0</strong><span>Total lost items</span></div>
+          <div class="stat found"><strong id="statFound">0</strong><span>Total found items</span></div>
+          <div class="stat claimed"><strong id="statClaimed">0</strong><span>Claimed items</span></div>
+          <div class="stat available"><strong id="statAvailable">0</strong><span>Available items</span></div>
+        </div>
+        <div id="statsError" class="alert hidden stats-error" aria-live="polite"></div>
+
+        <div class="toolbar">
+          <div class="filters" role="group" aria-label="Filter by type">
+            <button class="chip selected" data-filter="all" type="button">All</button>
+            <button class="chip" data-filter="lost" type="button">Lost</button>
+            <button class="chip" data-filter="found" type="button">Found</button>
+          </div>
+          <div class="toolbar-right">
+            <label for="statusFilter">Status</label>
+            <select id="statusFilter">
+              <option value="all">All</option>
+              <option value="available">Available</option>
+              <option value="claimed">Claimed</option>
+            </select>
+            <span id="count" class="count" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="item-grid" id="results"><div class="empty">Loading...</div></div>
+        <p class="hint browse-hint">Found an item that belongs to you? Use its item ID on the Claim page.</p>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

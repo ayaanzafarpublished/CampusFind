@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Report an item you found on the Salim Habib University campus.">
+  <title>Report a found item - CampusFind</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/report-found.css">
+</head>
+<body data-page="report-found">
+  <div id="navbar"></div>
+  <main>
+    <header class="page-header"><div class="container"><h1>Report a found item</h1><p>Thank you for helping. Describe the item without revealing details only the owner would know.</p></div></header>
+    <section class="section">
+      <div class="container layout">
+        <form class="form-card" id="itemForm">
+          <div class="form-grid">
+            <div class="field"><label for="name">Item name</label>
+              <input id="name" name="name" type="text" required minlength="2" maxlength="60" placeholder="e.g. Blue water bottle"></div>
+            <div class="field"><label for="category">Category</label>
+              <select id="category" name="category" required></select></div>
+            <div class="field"><label for="studentName">Student name</label>
+              <input id="studentName" name="studentName" type="text" required minlength="2" maxlength="60" placeholder="Your full name"></div>
+            <div class="field"><label for="location">Where did you find it?</label>
+              <input id="location" name="location" type="text" required minlength="2" maxlength="80" placeholder="e.g. Library, 2nd floor"></div>
+            <div class="field full"><label for="description">Description</label>
+              <textarea id="description" name="description" required minlength="5" maxlength="300" placeholder="Colour, brand, marks, anything that identifies it"></textarea>
+              <span class="hint">5 to 300 characters. Leave out details only the owner would know.</span></div>
+            <div class="field"><label for="date">Date found</label>
+              <input id="date" name="date" type="date" required></div>
+            <div class="field"><label for="contact">Your email or phone number</label>
+              <input id="contact" name="contact" type="text" required maxlength="80" placeholder="name@example.com or 03001234567"></div>
+          </div>
+          <div class="form-actions"><button class="btn btn-primary" type="submit">Submit found report</button>
+            <a class="btn btn-ghost" href="browse.html">View all items</a></div>
+          <div id="message-box" class="alert hidden" aria-live="polite"></div>
+        </form>
+        <aside class="side-card"><h2>Before you submit</h2><ul><li>Hand valuables to campus security if you can.</li><li>Keep one identifying detail to yourself so the owner can prove it.</li><li>The owner will claim it using your item ID.</li><li>Your contact stays private.</li></ul></aside>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

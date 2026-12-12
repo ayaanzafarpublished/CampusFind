@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search CampusFind reports by item name, category, location, and report type.">
+  <title>Search items - CampusFind</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/search.css">
+</head>
+<body data-page="search">
+  <div id="navbar"></div>
+  <main>
+    <header class="page-header"><div class="container"><h1>Search items</h1><p>Search by name, category or location. Leave a box empty to ignore it.</p></div></header>
+    <section class="section">
+      <div class="container">
+        <form class="form-card search-form" id="searchForm">
+          <div class="field"><label for="name">Item name</label>
+            <input id="name" name="name" type="text" placeholder="e.g. wallet"></div>
+          <div class="field"><label for="category">Category</label>
+            <select id="category" name="category"></select></div>
+          <div class="field"><label for="location">Location</label>
+            <input id="location" name="location" type="text" placeholder="e.g. library"></div>
+          <div class="field"><label for="type">Report type</label>
+            <select id="type" name="type"><option value="all">Lost and found</option><option value="lost">Lost only</option><option value="found">Found only</option></select></div>
+          <div class="field"><button class="btn btn-primary" type="submit">Search</button></div>
+        </form>
+        <p class="count" id="count" aria-live="polite"></p>
+        <div class="item-grid" id="results"></div>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

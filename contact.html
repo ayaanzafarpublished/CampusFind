@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact CampusFind and Salim Habib University for help with lost and found reports.">
+  <title>Contact - CampusFind</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body data-page="contact">
+  <div id="navbar"></div>
+  <main>
+    <header class="page-header"><div class="container"><h1>Contact us</h1><p>Questions about a report or a problem with the site? Send a message.</p></div></header>
+    <section class="section">
+      <div class="container layout">
+        <form class="form-card" id="contactForm">
+          <input type="hidden" name="date" id="contactDate">
+          <div class="form-grid">
+            <div class="field"><label for="name">Your name</label>
+              <input id="name" name="name" type="text" required minlength="2" maxlength="60"></div>
+            <div class="field"><label for="email">Your email</label>
+              <input id="email" name="email" type="email" required maxlength="80"></div>
+            <div class="field full"><label for="msg">Message</label>
+              <textarea id="msg" name="message" required minlength="10" maxlength="500"></textarea></div>
+          </div>
+          <div class="form-actions"><button class="btn btn-primary" type="submit">Send message</button></div>
+          <div id="message-box" class="alert hidden" aria-live="polite"></div>
+        </form>
+        <aside class="side-card">
+          <h2>Salim Habib University</h2>
+          <ul class="contact-list">
+            <li>Salim Habib Road, Korangi Creek, Karachi 74900</li>
+            <li>Phone: 021-35122931-5</li>
+            <li>WhatsApp: 0316-2754504</li>
+            <li>Website: <a href="https://shu.edu.pk/" target="_blank" rel="noopener">shu.edu.pk</a></li>
+          </ul>
+          <h2>Before you write</h2>
+          <ul><li>Include the item ID if your question is about a report.</li><li>Messages are saved by the C++ server in <code>messages.txt</code>.</li></ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

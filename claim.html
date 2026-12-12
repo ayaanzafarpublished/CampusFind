@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Claim a found item using its CampusFind item ID.">
+  <title>Claim an item - CampusFind</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/claim.css">
+</head>
+<body data-page="claim">
+  <div id="navbar"></div>
+  <main>
+    <header class="page-header"><div class="container"><h1>Claim a found item</h1><p>Enter the item ID from the Browse page and explain how you can prove it is yours.</p></div></header>
+    <section class="section">
+      <div class="container layout">
+        <form class="form-card" id="claimForm">
+          <input type="hidden" name="date" id="claimDate">
+          <div class="form-grid">
+            <div class="field full"><label for="itemId">Item ID</label>
+              <input id="itemId" name="itemId" type="number" min="1" required placeholder="e.g. 3">
+              <span class="hint" id="itemPreview" aria-live="polite"></span></div>
+            <div class="field"><label for="claimantName">Your name</label>
+              <input id="claimantName" name="claimantName" type="text" required minlength="2" maxlength="60"></div>
+            <div class="field"><label for="claimantContact">Your email or phone number</label>
+              <input id="claimantContact" name="claimantContact" type="text" required maxlength="80" placeholder="name@example.com or 03001234567"></div>
+            <div class="field full"><label for="message">How can you prove it is yours?</label>
+              <textarea id="message" name="message" required minlength="10" maxlength="300" placeholder="Describe marks, contents, serial number or when you lost it"></textarea></div>
+          </div>
+          <div class="form-actions"><button class="btn btn-primary" type="submit">Submit claim</button>
+            <a class="btn btn-ghost" href="browse.html">Find the item ID</a></div>
+          <div id="message-box" class="alert hidden" aria-live="polite"></div>
+        </form>
+        <aside class="side-card"><h2>What happens next</h2>
+          <ul><li>The item is marked as claimed.</li><li>Your claim is saved as pending verification.</li><li>Your contact details are stored privately and never shown on the website.</li><li>Only found items can be claimed.</li></ul></aside>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
