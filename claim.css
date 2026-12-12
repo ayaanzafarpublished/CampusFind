@@ -1,0 +1,16 @@
+.layout { display: grid; grid-template-columns: 1.7fr 1fr; gap: 24px; align-items: start; }
+.form-card { border-top: 5px solid #3F7BC0; }
+.side-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+.side-card h2 { font-size: 1.2rem; margin-bottom: 10px; }
+.side-card h2:not(:first-child) { margin-top: 20px; }
+.side-card ul { padding-left: 18px; color: var(--muted); display: grid; gap: 6px; }
+#itemPreview { color: var(--navy-2); font-weight: 600; min-height: 1.2em; }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; }
+}

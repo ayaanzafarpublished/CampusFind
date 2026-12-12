@@ -1,0 +1,12 @@
+.about-grid { display: grid; grid-template-columns: 1.7fr 1fr; gap: 24px; align-items: start; }
+.about-grid h2 { font-size: 1.25rem; margin: 18px 0 6px; }
+.about-grid h2:first-child { margin-top: 0; }
+.about-grid p { color: var(--muted); max-width: 66ch; }
+.side-card { background: var(--navy); color: var(--white); border-radius: var(--radius); padding: 24px; }
+.side-card h2 { color: var(--white); font-size: 1.2rem; margin-bottom: 12px; }
+dt { color: var(--blue); font-size: .85rem; margin-top: 10px; }
+dd { font-weight: 600; }
+
+@media (max-width: 860px) {
+  .about-grid { grid-template-columns: 1fr; }
+}
